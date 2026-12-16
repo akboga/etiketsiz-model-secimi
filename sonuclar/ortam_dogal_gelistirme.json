@@ -1,0 +1,73 @@
+{
+  "python": "3.13.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1",
+  "pyod": "3.6.9",
+  "adaylar": [
+    "iforest_n100",
+    "iforest_n200_s512_f1.0",
+    "iforest_n100_s256_f0.5",
+    "lof_k5",
+    "lof_k10",
+    "lof_k20",
+    "lof_k50",
+    "ocsvm_nu0.01",
+    "ocsvm_nu0.05",
+    "ocsvm_nu0.1",
+    "pca_0.3",
+    "pca_0.5",
+    "pca_0.8",
+    "knn_k5",
+    "knn_k20",
+    "hbos_b10",
+    "hbos_b20",
+    "ecod",
+    "copod"
+  ],
+  "ayar": {
+    "deney": "dogal",
+    "grup": "gelistirme",
+    "veriler": "",
+    "veri_klasoru": "/Users/hiakboga/Downloads/Tüm Kodlar/05_TEZ_DENEY_V3/veri",
+    "cikti": "/Users/hiakboga/Downloads/Tüm Kodlar/05_TEZ_DENEY_V3/sonuclar",
+    "hizli": false,
+    "tohumlar": "",
+    "is_parcacigi": 7
+  },
+  "olcek": {
+    "MAKS_EGITIM": 10000,
+    "MAKS_KALIBRASYON": 2000,
+    "YENIDEN_EGITIM": 4
+  },
+  "tohumlar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "veri_sha256": {
+    "annthyroid": "e738f7c58a8740d2c4aac4c71ff49ce5e1d1aa16f44178135fc9c09df05fad1b",
+    "pendigits": "c4936b89dcdad59d303020e492f763a0f54170080d787c77497609acbb9c2d79",
+    "shuttle": "26900b0f6be45d9ddb7a402c9b2f956ceda42d23a8ca4cf4406b8bc1352823d1",
+    "creditcard": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89"
+  }
+}

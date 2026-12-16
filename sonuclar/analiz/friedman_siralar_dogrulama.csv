@@ -1,0 +1,11 @@
+secici,ortalama_sira,etiket
+uzlasma,3.917,Uzlaşma
+sabit_iforest,4.333,Sabit IForest
+ust_uyum,4.583,Üst sıra uyumu (T)
+perini,5.083,Perini vd. (2020)
+rastgele,5.75,Rastgele
+risk_min_asoi,5.75,"Risk duyarlı min(S,T,B,ASOI)"
+asoi,6.0,ASOI
+risk_min,6.042,"Risk duyarlı min(S,T,B)"
+kararlilik,6.708,Kararlılık (S)
+dayaniklilik,6.833,Gürültü dayanıklılığı (B)

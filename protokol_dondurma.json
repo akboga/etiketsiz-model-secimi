@@ -1,0 +1,41 @@
+{
+  "tarih": "2026-11-28T12:56:39",
+  "ayarlar_sha256": "38ab9c1bd8e44e873733ea668d199c43d2109ad5f9ffbb8f7ee05f154724a9e3",
+  "secim_sha256": "3027360e2333ccad00fa2aed20d01c4e3b79865763424d8a07121eefc4f89231",
+  "kurallar": {
+    "UST_ORAN": 0.05,
+    "RISK_GOSTERGELERI": [
+      "stability",
+      "topk",
+      "robustness"
+    ],
+    "RISK_ESIK": 0.5,
+    "RISK_FARK": 0.05,
+    "VARSAYILAN_MODEL": "iforest_n100",
+    "GURULTU_ORANI": 0.03,
+    "PERINI_PSI": 0.75,
+    "ASOI_ALFA": 0.5314,
+    "MAKS_EGITIM": 10000,
+    "YENIDEN_EGITIM": 4
+  },
+  "gelistirme": [
+    "annthyroid",
+    "pendigits",
+    "shuttle",
+    "creditcard"
+  ],
+  "dogrulama": [
+    "Ionosphere",
+    "musk",
+    "Cardiotocography",
+    "satellite",
+    "optdigits",
+    "thyroid",
+    "Wilt",
+    "PageBlocks",
+    "breastw",
+    "Waveform",
+    "letter",
+    "yeast"
+  ]
+}

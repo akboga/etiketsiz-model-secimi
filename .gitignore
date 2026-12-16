@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+veri/*.npz
+veri/*.csv
+sonuclar/topluluk_skorlar/
+sonuclar/topluluk_skorlar_v2/
+sonuclar/tum_parcalar.csv
+sonuclar_hizli/
+_github_aktarim.tgz

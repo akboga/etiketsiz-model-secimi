@@ -1,0 +1,87 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}"
+  },
+  "tasks": [
+    {
+      "label": "0) Kurulum (sanal ortam + paketler)",
+      "type": "shell",
+      "command": "python3 -m venv .venv && .venv/bin/pip install -U pip && .venv/bin/pip install -r requirements.txt"
+    },
+    {
+      "label": "1) ADBench verilerini indir",
+      "type": "shell",
+      "command": ".venv/bin/python veri_indir.py"
+    },
+    {
+      "label": "2) HIZLI: geliştirme (sunum için)",
+      "type": "shell",
+      "command": ".venv/bin/python deney_calistir.py --deney dogal --grup gelistirme --hizli"
+    },
+    {
+      "label": "3) HIZLI: doğrulama (sunum için)",
+      "type": "shell",
+      "command": ".venv/bin/python deney_calistir.py --deney dogal --grup dogrulama --hizli"
+    },
+    {
+      "label": "4) HIZLI: kontaminasyon",
+      "type": "shell",
+      "command": ".venv/bin/python deney_calistir.py --deney kontaminasyon --grup tumu --hizli"
+    },
+    {
+      "label": "5) HIZLI: analiz",
+      "type": "shell",
+      "command": ".venv/bin/python analiz.py --cikti sonuclar_hizli",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "TAM-1) Geliştirme (20 tohum)",
+      "type": "shell",
+      "command": ".venv/bin/python deney_calistir.py --deney dogal --grup gelistirme"
+    },
+    {
+      "label": "TAM-2) Protokolü dondur",
+      "type": "shell",
+      "command": ".venv/bin/python protokol_dondur.py"
+    },
+    {
+      "label": "TAM-3) Doğrulama (20 tohum)",
+      "type": "shell",
+      "command": ".venv/bin/python deney_calistir.py --deney dogal --grup dogrulama"
+    },
+    {
+      "label": "TAM-4) Koşullu deneyler (kontaminasyon, ilgisiz, boyut)",
+      "type": "shell",
+      "command": ".venv/bin/python deney_calistir.py --deney kontaminasyon --grup tumu && .venv/bin/python deney_calistir.py --deney ilgisiz --grup tumu && .venv/bin/python deney_calistir.py --deney boyut --grup tumu"
+    },
+    {
+      "label": "TAM-5) Analiz",
+      "type": "shell",
+      "command": ".venv/bin/python analiz.py --cikti sonuclar"
+    },
+    {
+      "label": "EK-0) Topluluk: ek protokolü dondur (bir kez)",
+      "type": "shell",
+      "command": ".venv/bin/python topluluk_dondur.py"
+    },
+    {
+      "label": "EK-1) Topluluk: bütün deneylerin test skorlarını üret + doğrula",
+      "type": "shell",
+      "command": ".venv/bin/python topluluk_skor.py"
+    },
+    {
+      "label": "EK-2) Topluluk: analiz",
+      "type": "shell",
+      "command": ".venv/bin/python topluluk_analiz.py"
+    },
+    {
+      "label": "EK-3) Holm düzeltmesi",
+      "type": "shell",
+      "command": ".venv/bin/python holm_analiz.py"
+    }
+  ]
+}

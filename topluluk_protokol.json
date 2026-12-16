@@ -1,0 +1,16 @@
+{
+  "aciklama": "Topluluk seçicisinin ek protokolü. Ana protokol dondurulduktan ve doğal koşuldaki doğrulama sonuçları görüldükten sonra eklenmiştir; kontrollü koşullardaki topluluk sonuçları bu dondurmadan sonra hesaplanmıştır.",
+  "dondurma_zamani_utc": "2026-12-14T20:40:10+00:00",
+  "kurallar": {
+    "K": 3,
+    "siralama": "uzlasma",
+    "aile_kisiti": false,
+    "birlestirme": "sira_ortalamasi"
+  },
+  "sha256": {
+    "topluluk_ayarlar.py": "d5832c53398496ce95425c5397ca2a4daa6edee1ca2a2be64feedcfe0f66f64f",
+    "topluluk_skor.py": "3f07ef39276aa976052d6fe0a820c4027f60390d1ddee8408373a43d21812c0b",
+    "topluluk_analiz.py": "10f551eba1b9dac94593eafc9779441ad41a90a926289c488ec17a17dc4e8f81"
+  },
+  "ana_protokol_degismedi": true
+}

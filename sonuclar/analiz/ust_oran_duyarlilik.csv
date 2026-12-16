@@ -1,0 +1,9 @@
+grup,secici,0.01,0.03,0.05,0.1
+dogrulama,ASOI,0.2212,0.2429,0.2365,0.2386
+dogrulama,"Risk duyarlı min(S,T,B)",0.1772,0.1865,0.1866,0.1884
+dogrulama,"Risk duyarlı min(S,T,B,ASOI)",0.157,0.1674,0.1802,0.1894
+dogrulama,Üst sıra uyumu (T),0.247,0.1921,0.2026,0.2351
+gelistirme,ASOI,0.1941,0.1523,0.1356,0.1224
+gelistirme,"Risk duyarlı min(S,T,B)",0.2439,0.2408,0.2346,0.2593
+gelistirme,"Risk duyarlı min(S,T,B,ASOI)",0.1906,0.156,0.1541,0.1276
+gelistirme,Üst sıra uyumu (T),0.2831,0.1757,0.1348,0.1413

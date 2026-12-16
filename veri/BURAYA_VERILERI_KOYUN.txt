@@ -1,0 +1,2 @@
+ADBench .npz dosyaları için: python veri_indir.py
+Credit Card için Kaggle "Credit Card Fraud Detection" veri setini creditcard.csv adıyla buraya koyun.
