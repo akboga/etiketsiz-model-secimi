@@ -12,7 +12,7 @@ for w in ["Regular","Bold","Italic"]:
         fm.fontManager.addfont(f"/usr/share/fonts/truetype/liberation/LiberationSerif-{w}.ttf")
     except Exception:
         pass
-plt.rcParams.update({"font.family":["Liberation Serif","Times New Roman","serif"],"font.size":10,"axes.edgecolor":"#999999",
+plt.rcParams.update({"font.family":"serif","font.serif":["Liberation Serif","Times New Roman","DejaVu Serif"],"font.size":10,"axes.edgecolor":"#999999",
   "axes.labelcolor":"#191919","xtick.color":"#666666","ytick.color":"#666666","axes.spines.top":False,
   "axes.spines.right":False,"axes.linewidth":0.8,"savefig.dpi":300,"savefig.bbox":"tight"})
 MAVI,TURUNCU,SU="#257de0","#f47230","#00b894"; GRI="#9a9a9a"; MET="#191919"; IK="#666666"; IZ="#e7e7e7"
