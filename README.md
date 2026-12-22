@@ -1,4 +1,4 @@
-# Tablosal Verilerde Gözetimsiz Anomali Tespiti İçin Güvenilirlik Temelli Model Seçimi
+# Yapay Zeka Tabanlı Farklı Veri Setlerindeki Veri Anomalisinin Tespiti
 
 Bu depo, Isparta Süleyman Demirel Üniversitesi Fen Bilimleri Enstitüsü Bilgisayar Mühendisliği
 Anabilim Dalı'nda hazırlanan yüksek lisans tezinin deney yazılımını, dondurulmuş protokol
@@ -120,8 +120,8 @@ Yarıda kesilen çalıştırmalar aynı komutla kaldığı yerden sürer.
 
 Bu depodaki yazılımı veya sonuçları kullanırsanız lütfen tezi kaynak gösteriniz:
 
-> Akboğa, H. İ. (2026). *Tablosal verilerde gözetimsiz anomali tespiti için güvenilirlik
-> temelli model seçimi* [Yüksek lisans tezi, Isparta Süleyman Demirel Üniversitesi].
+> Akboğa, H.İ., 2027. Yapay Zeka Tabanlı Farklı Veri Setlerindeki Veri Anomalisinin Tespiti.
+> Süleyman Demirel Üniversitesi, Fen Bilimleri Enstitüsü, Yüksek Lisans Tezi, Isparta.
 
 ## Lisans
 
